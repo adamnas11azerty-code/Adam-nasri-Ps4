@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050914">
+<title>ADEM NASRI — PS4 Firmware</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;font-family:Arial,sans-serif}
+header{padding:14px 18px;background:#050914;border-bottom:1px solid #123b70;text-align:center}
+header strong{font-size:clamp(24px,5vw,42px);font-style:italic;letter-spacing:1px}
+main{max-width:1100px;margin:0 auto;padding:18px 12px 42px}
+img{display:block;width:100%;height:auto;border:1px solid #087cff;border-radius:12px;box-shadow:0 0 22px #006dff66}
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+button{background:#061a36;color:white;border:1px solid #168cff;border-radius:12px;padding:11px 18px;font-weight:bold}
+#detail{display:none}footer{text-align:center;color:#7b9abf;padding:18px;font-size:12px}
+</style>
+</head>
+<body>
+<header><strong>ADEM NASRI</strong></header>
+<main>
+<section id="home">
+<img src="home-design.jpg" alt="ADEM NASRI PS4 firmware home design">
+<nav><button id="open">Open firmware page</button></nav>
+</section>
+<section id="detail">
+<nav><button id="back">← Back to Versions</button></nav>
+<img src="firmware-design.jpg" alt="ADEM NASRI PS4 firmware information design">
+</section>
+</main>
+<footer>Visual design preview • ADEM NASRI</footer>
+<script>
+const home=document.getElementById('home'),detail=document.getElementById('detail');
+document.getElementById('open').onclick=()=>{home.style.display='none';detail.style.display='block';window.scrollTo(0,0)};
+document.getElementById('back').onclick=()=>{detail.style.display='none';home.style.display='block';window.scrollTo(0,0)};
+</script>
+</body></html>
