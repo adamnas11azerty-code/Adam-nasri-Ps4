@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ADEM NASRI - PS4 Firmware</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:white;font-family:Arial}
+header{padding:18px;background:#050914;text-align:center;border-bottom:1px solid #087cff}
+header strong{font-size:32px;font-style:italic}
+main{max-width:1100px;margin:auto;padding:15px}
+img{width:100%;height:auto;display:block;border:1px solid #087cff;border-radius:12px;box-shadow:0 0 22px #006dff66}
+nav{text-align:center;margin:15px}
+button{background:#061a36;color:white;border:1px solid #168cff;border-radius:12px;padding:13px 20px;font-weight:bold}
+#detail{display:none}
+</style>
+</head>
+<body>
+<header><strong>ADEM NASRI</strong></header>
+<main>
+<section id="home">
+<img src="home-design.jpg" alt="PS4 Home">
+<nav><button onclick="showDetail()">Open firmware page</button></nav>
+</section>
+
+<section id="detail">
+<nav><button onclick="showHome()">← Back to Versions</button></nav>
+<img src="firmware-design.jpg" alt="PS4 Firmware">
+</section>
+</main>
+<script>
+function showDetail(){
+document.getElementById('home').style.display='none';
+document.getElementById('detail').style.display='block';
+window.scrollTo(0,0);
+}
+function showHome(){
+document.getElementById('detail').style.display='none';
+document.getElementById('home').style.display='block';
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
